@@ -1,0 +1,44 @@
+@font-face {
+  font-family: 'Game Paused DEMO';
+  src: local('Game Paused DEMO'),
+       local('Game Paused DEMO Regular'),
+       url('./fonts/GamePausedDEMO.woff2') format('woff2'),
+       url('./fonts/GamePausedDEMO.woff') format('woff'),
+       url('./fonts/GamePausedDEMO.ttf') format('truetype'),
+       url('./fonts/GamePausedDEMO.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Game Paused DEMO', monospace;
+}
+
+.story-page {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #000000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: clamp(24px, 6vw, 72px);
+  gap: 1.5rem;
+}
+
+.story-twist {
+  font-weight: bold;
+}
