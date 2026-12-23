@@ -1,16 +1,3 @@
-@font-face {
-  font-family: 'Game Paused DEMO';
-  src: local('Game Paused DEMO'),
-       local('Game Paused DEMO Regular'),
-       url('./fonts/GamePausedDEMO.woff2') format('woff2'),
-       url('./fonts/GamePausedDEMO.woff') format('woff'),
-       url('./fonts/GamePausedDEMO.ttf') format('truetype'),
-       url('./fonts/GamePausedDEMO.otf') format('opentype');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
 *,
 *::before,
 *::after {
@@ -25,7 +12,7 @@ body,
   min-height: 100vh;
   background-color: #000000;
   color: #ffffff;
-  font-family: 'Game Paused DEMO', monospace;
+  font-family: 'ByteBounce', monospace;
 }
 
 .story-page {
